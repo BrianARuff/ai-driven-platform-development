@@ -1,0 +1,42 @@
+.button {
+  /* Layout */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  /* Sizing */
+  min-width: var(--button-min-width);
+  max-height: var(--button-max-height);
+  padding: var(--padding-button-vertical) var(--padding-button-horizontal);
+
+  /* Typography */
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 12px;
+  line-height: normal;
+
+  /* Visual - Default state */
+  background-color: var(--button-primary-bg-default);
+  color: var(--button-primary-text-default);
+  border: 2px solid transparent;
+  border-radius: var(--button-border-radius);
+
+  /* Interaction */
+  cursor: pointer;
+  transition:
+    background-color 0.15s ease-in-out,
+    border-color 0.15s ease-in-out;
+}
+
+.button:hover {
+  background-color: var(--button-primary-bg-hover);
+}
+
+.button:active {
+  background-color: var(--button-primary-bg-active);
+}
+
+.button:focus-visible {
+  border-color: var(--button-primary-border-focus);
+  outline: none;
+}

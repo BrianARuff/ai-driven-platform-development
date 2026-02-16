@@ -1,0 +1,21 @@
+:root {
+  /* Button - Primary - Background */
+  --button-primary-bg-default: #0a66c2;
+  --button-primary-bg-hover: #085299;
+  --button-primary-bg-active: #063d73;
+
+  /* Button - Primary - Text */
+  --button-primary-text-default: #ffffff;
+
+  /* Button - Primary - Border */
+  --button-primary-border-focus: #99c2eb;
+
+  /* Button - Sizing */
+  --button-border-radius: 4px;
+  --button-min-width: 24px;
+  --button-max-height: 36px;
+
+  /* Button - Spacing */
+  --padding-button-horizontal: 16px;
+  --padding-button-vertical: 10px;
+}
